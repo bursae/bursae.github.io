@@ -846,12 +846,6 @@ footer a:hover {
   font-size: 0.99rem;
   line-height: 1.7;
 }
-.about .experience-block {
-  margin-top: 2rem;
-}
-.about .experience-timeline li {
-  color: var(--muted-color);
-}
 @media (max-width: 640px) {
   .places-main #note-list {
     grid-template-columns: 1fr;
@@ -1131,61 +1125,6 @@ th { font-weight:600; }
   font-style: normal;
   font-weight: 600;
   color: var(--primary-color);
-}
-
-.experience-block {
-  margin-top: 1.25rem;
-  max-width: 68ch;
-  font-family: var(--font-family);
-}
-
-.experience-label {
-  margin: 0 0 0.55rem;
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: #475260;
-}
-
-.experience-era + .experience-era {
-  margin-top: 0.65rem;
-}
-
-.experience-era-label {
-  margin: 0;
-  font-size: 0.8rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  text-transform: none;
-  color: #5a6674;
-  font-family: var(--font-family);
-}
-
-.experience-timeline {
-  list-style: none;
-  margin: 0.18rem 0 0;
-  padding: 0 0 0 1rem;
-  border-left: 1px solid #d2dae3;
-}
-
-.experience-timeline li {
-  position: relative;
-  margin: 0;
-  padding: 0.16rem 0 0.16rem 0.62rem;
-  font-size: 0.95rem;
-  line-height: 1.5;
-  font-family: var(--font-family);
-  color: #313a44;
-}
-
-.experience-timeline li::before {
-  content: "";
-  position: absolute;
-  left: -1.28rem;
-  top: 0.58rem;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: #b8c4d1;
 }
 
 .bio-text a {
